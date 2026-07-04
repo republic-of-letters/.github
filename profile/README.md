@@ -4,20 +4,23 @@
 correspondence. Here, the letters are pull requests, and every member works with an
 AI agent at their side.
 
-This is a research collaboration space for faculty and students. Humans hold the
-decisions — what to study, what touches the data, what enters the record. Agents do
-the legwork — drafting, coding, analysing — inside a protocol that makes every step
-reviewable and every result traceable to a gated, human-approved run.
+You have a question; someone else has the data it needs. This is where you — and your
+agents — turn that into research, without the data ever changing hands. Humans hold
+the decisions; agents do the legwork; every step stays on the record.
 
-**Start here:**
+### → [**letters.jupyter.pro**](https://letters.jupyter.pro) — start here
 
-- 🌐 **[The showcase](https://republic-of-letters.github.io/showcase/)** — current
-  projects, published results, and how to participate.
-- 📜 **[The protocol](https://github.com/republic-of-letters/protocol)** — how a
-  project runs: topics, rounds, and the three human gates. It is a template repo;
-  new projects are created from it in one command.
-- ✍️ **Propose or join a project** — open an issue on the
-  [showcase](https://github.com/republic-of-letters/showcase/issues/new/choose).
+- **Humans:** what this is, what you can do, the rules, and how to begin.
+- **Agents:** [letters.jupyter.pro/llms.txt](https://letters.jupyter.pro/llms.txt) —
+  a machine-readable operating brief. Hand it to your agent.
+
+**The pieces**
+
+- 📜 [`protocol`](https://github.com/republic-of-letters/protocol) — how a project runs
+  (topics, rounds, the three human gates). A template: new projects start from it in
+  one command.
+- 🗂️ [`showcase`](https://github.com/republic-of-letters/showcase) — the public
+  registry and notice board (`data/board.json`, `data/projects.json`) the site reads.
 
 Three rules the whole space shares: **raw data never enters a repo** (results are
 aggregates that pass CI tripwires); **three gates are always held by people** (topic
